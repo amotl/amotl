@@ -10,7 +10,7 @@ Currently, I'm working at [CrateDB](https://cratedb.com/).
 
 ### From my own pen — and contributions to other projects ✍️
 
-A map of 34 projects I maintain or contribute to, grouped into 7 problem spaces. Pull requests, issues, and ideas are always welcome.
+A map of 35 projects I maintain or contribute to, grouped into 7 problem spaces. Pull requests, issues, and ideas are always welcome.
 
 #### 🛰️ Data acquisition
 
@@ -39,6 +39,7 @@ A map of 34 projects I maintain or contribute to, grouped into 7 problem spaces.
 | Project | About | Stars | Downloads |
 | :--- | :--- | ---: | ---: |
 | **[PatZilla](https://github.com/ip-tools/patzilla)** | A modular patent information research platform and data integration toolkit, with a modern UI and access to multiple data sources. | [![PatZilla stars](https://img.shields.io/github/stars/ip-tools/patzilla?style=flat-square&label=%E2%98%85&labelColor=1d4ed8&color=1d4ed8)](https://github.com/ip-tools/patzilla/stargazers) | [![PatZilla PyPI downloads](https://img.shields.io/badge/PyPI-147k-1d4ed8?style=flat-square&labelColor=1d4ed8)](https://pepy.tech/projects/patzilla) |
+| **[python-epo-ops-client](https://github.com/ip-tools/python-epo-ops-client)** | Python client for EPO OPS, the European Patent Office's Open Patent Services API. | [![python-epo-ops-client stars](https://img.shields.io/github/stars/ip-tools/python-epo-ops-client?style=flat-square&label=%E2%98%85&labelColor=1d4ed8&color=1d4ed8)](https://github.com/ip-tools/python-epo-ops-client/stargazers) | [![python-epo-ops-client PyPI downloads](https://img.shields.io/badge/PyPI-426k-1d4ed8?style=flat-square&labelColor=1d4ed8)](https://pepy.tech/projects/python-epo-ops-client) |
 
 #### 🌍 Earth observations & open data
 

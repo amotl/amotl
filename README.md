@@ -1,6 +1,6 @@
 ### Hi, I'm Andreas 👋
 
-**Staff software engineer · Open-source contributor · Data tooling enthusiast**
+**Staff software engineer and architect · Open-source contributor · Data tooling enthusiast**
 
 I've worked as a software engineer for several years, in a range of roles. I've made several contributions to open source and helped create different online communities. Besides contributing to open source, I enjoy interacting with people and like to explore software development in general.
 

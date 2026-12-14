@@ -10,8 +10,16 @@ Receiving contributions to any of them makes me happy. Enjoy!
 
 #### Data acquisition
 - [Kotori] - A flexible data historian based on InfluxDB, Grafana, MQTT and more.
-- [Terkin] - A datalogger for MicroPython and CPython.
 - [mqttwarn] - Subscribe to MQTT topics and notify pluggable services.
+- [Terkin] - A datalogger for MicroPython and CPython.
+
+#### Data transformation
+- [omniload] - A polyglot data loader based on dlt. Copy data between any source and any destination.
+- [macropipe] - Text-based macro languages that compile to Polars expressions.
+- [tikray] - A compact data transformation engine.
+
+#### Information systems
+- [PatZilla] - A modular patent information research platform and data integration toolkit with a modern user interface and access to multiple data sources.
 
 #### Earth observations / Open Data
 - [Wetterdienst] - Python Toolset For Accessing Weather Data From German Weather Service.
@@ -27,17 +35,19 @@ Receiving contributions to any of them makes me happy. Enjoy!
 - [discodoc] - Create hardcopy-like documents from Discourse content easily.
 - [github-to-discourse] - Forward any 'push' webhooks it receives to a specified thread on a Discourse forum.
 
-#### Misc
-- [PatZilla] - A modular patent information research platform and data integration toolkit with a modern user interface and access to multiple data sources.
+#### Miscellaneous
 - [Vasuki] - Vasuki generates different kinds of random unique identifiers, tokens and words. Aims to make identifier generation effortless.
 - [Shaka Packager] - A media packaging and development framework for VOD and Live DASH and HLS applications, which is part of the infrastructure powering YouTube.
+- [pueblo] - A Python toolbox library.
 - [Pycom MicroPython] - The firmware powering Pycom devices, a fork of MicroPython.
 - [lovely.testlayers] - Testlayers for Python's unittest and zope.testrunner.
+- [verlib2] - A standalone bundle of "distutils.version" and "packaging.version", without anything else.
 - [xmpppy] - Python 2/3 implementation of XMPP (RFC3920, RFC3921).
 
 [Kotori]: https://github.com/daq-tools/kotori
 [PatZilla]: https://github.com/ip-tools/patzilla
 [mqttwarn]: https://github.com/jpmens/mqttwarn
+[omniload]: https://github.com/panodata/omniload
 [Grafana Map Panel]: https://github.com/panodata/grafana-map-panel
 [Wetterdienst]: https://github.com/panodata/wetterdienst
 [Luftdatenpumpe]: https://github.com/panodata/luftdatenpumpe
@@ -51,6 +61,10 @@ Receiving contributions to any of them makes me happy. Enjoy!
 [discodoc]: https://github.com/panodata/discodoc
 [github-to-discourse]: https://github.com/huw/github-to-discourse
 [lovely.testlayers]: https://github.com/lovelysystems/lovely.testlayers
+[macropipe]: https://github.com/panodata/macropipe
+[tikray]: https://github.com/panodata/tikray
+[pueblo]: https://github.com/pyveci/pueblo
+[verlib2]: https://github.com/pyveci/verlib2
 [xmpppy]: https://github.com/xmpppy/xmpppy
 
 <!--

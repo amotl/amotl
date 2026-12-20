@@ -10,7 +10,7 @@ Currently, I'm working at [CrateDB](https://cratedb.com/).
 
 ### From my own pen — and contributions to other projects ✍️
 
-A map of 35 projects I maintain or contribute to, grouped into 7 problem spaces. Pull requests, issues, and ideas are always welcome.
+A map of 37 projects I maintain or contribute to, grouped into 7 problem spaces. Pull requests, issues, and ideas are always welcome.
 
 #### 🛰️ Data acquisition
 
@@ -22,6 +22,7 @@ A map of 35 projects I maintain or contribute to, grouped into 7 problem spaces.
 
 #### 🔀 Data loading and transformation
 
+- **[Apprise](https://github.com/caronc/apprise)** is a push notification library that works with just about every platform. [![Apprise stars](https://img.shields.io/github/stars/caronc/apprise?style=flat-square&label=%E2%98%85&labelColor=6d28d9&color=6d28d9)](https://github.com/caronc/apprise/stargazers) [![Apprise PyPI downloads](https://img.shields.io/badge/PyPI-209M-6d28d9?style=flat-square&labelColor=6d28d9)](https://pepy.tech/projects/apprise)
 - **[cratedb-toolkit](https://github.com/crate/cratedb-toolkit)** is an SDK for CrateDB and CrateDB Cloud. [![cratedb-toolkit stars](https://img.shields.io/github/stars/crate/cratedb-toolkit?style=flat-square&label=%E2%98%85&labelColor=6d28d9&color=6d28d9)](https://github.com/crate/cratedb-toolkit/stargazers) [![cratedb-toolkit PyPI downloads](https://img.shields.io/badge/PyPI-292k-6d28d9?style=flat-square&labelColor=6d28d9)](https://pepy.tech/projects/cratedb-toolkit)
 - **[influxio](https://github.com/daq-tools/influxio)** imports and exports data to and from InfluxDB. [![influxio stars](https://img.shields.io/github/stars/daq-tools/influxio?style=flat-square&label=%E2%98%85&labelColor=6d28d9&color=6d28d9)](https://github.com/daq-tools/influxio/stargazers) [![influxio PyPI downloads](https://img.shields.io/badge/PyPI-61k-6d28d9?style=flat-square&labelColor=6d28d9)](https://pepy.tech/projects/influxio)
 - **[macropipe](https://github.com/panodata/macropipe)** provides text-based macro languages that compile to Polars expressions. [![macropipe stars](https://img.shields.io/github/stars/panodata/macropipe?style=flat-square&label=%E2%98%85&labelColor=6d28d9&color=6d28d9)](https://github.com/panodata/macropipe/stargazers) [![macropipe PyPI downloads](https://img.shields.io/badge/PyPI-7k-6d28d9?style=flat-square&labelColor=6d28d9)](https://pepy.tech/projects/macropipe)
@@ -32,6 +33,7 @@ A map of 35 projects I maintain or contribute to, grouped into 7 problem spaces.
 
 #### 🗂️ Information systems
 
+- **[mongodb-gridfs-beaker](https://github.com/beaker-backends/mongodb-gridfs-beaker)** is a Beaker backend for storing sessions and caches in MongoDB GridFS. [![mongodb-gridfs-beaker stars](https://img.shields.io/github/stars/beaker-backends/mongodb-gridfs-beaker?style=flat-square&label=%E2%98%85&labelColor=1d4ed8&color=1d4ed8)](https://github.com/beaker-backends/mongodb-gridfs-beaker/stargazers) [![mongodb-gridfs-beaker PyPI downloads](https://img.shields.io/badge/PyPI-86k-1d4ed8?style=flat-square&labelColor=1d4ed8)](https://pepy.tech/projects/mongodb-gridfs-beaker)
 - **[PatZilla](https://github.com/ip-tools/patzilla)** is a modular patent information research platform and data integration toolkit, with a modern UI and access to multiple data sources. [![PatZilla stars](https://img.shields.io/github/stars/ip-tools/patzilla?style=flat-square&label=%E2%98%85&labelColor=1d4ed8&color=1d4ed8)](https://github.com/ip-tools/patzilla/stargazers) [![PatZilla PyPI downloads](https://img.shields.io/badge/PyPI-147k-1d4ed8?style=flat-square&labelColor=1d4ed8)](https://pepy.tech/projects/patzilla)
 - **[python-epo-ops-client](https://github.com/ip-tools/python-epo-ops-client)** is a Python client for EPO OPS, the European Patent Office's Open Patent Services API. [![python-epo-ops-client stars](https://img.shields.io/github/stars/ip-tools/python-epo-ops-client?style=flat-square&label=%E2%98%85&labelColor=1d4ed8&color=1d4ed8)](https://github.com/ip-tools/python-epo-ops-client/stargazers) [![python-epo-ops-client PyPI downloads](https://img.shields.io/badge/PyPI-426k-1d4ed8?style=flat-square&labelColor=1d4ed8)](https://pepy.tech/projects/python-epo-ops-client)
 
